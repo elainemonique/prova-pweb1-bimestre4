@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Canal de Suporte</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main>
+            <h1>Canal de Suporte</h1>
+            <form id="suporte">
+                <p>
+                    <label for="nome">Nome: </label>
+                    <input id="nome" type="text" placeholder="Digite seu nome" />
+                </p>
+                <p>
+                    <label for="email">E-mail: </label>
+                    <input id="email" type="email" placeholder="Digite seu email" />
+                </p>
+                <p>
+                    <label for="assunto">Assunto:</label>
+                    <select id="assunto" name="assunto">
+                        <option>Dúvida</option>
+                        <option>Reclamação</option>
+                        <option>Sujestão</option>
+                        <option>Outro</option>
+                    </select>
+                    
+                </p>
+                <p>
+                    <label for="observacao">Observação</label>
+                    <input id="observacao" type="text" maxlength="300" minlength="10">
+                </p>
+                <p>
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" pattern="\(\d{2}\)\s\d{4,5}-\d{4}" placeholder="(82) 99999-9999">
+                </p>
+                <p>
+                    <label><input id="aceito" type="checkbox" /> Autorizo contato</label>
+                </p>
+                <button type="submit">Enviar</button>
+
+                <p id="aviso"></p>
+            </form>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
